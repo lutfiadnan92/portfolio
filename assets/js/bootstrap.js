@@ -1,5 +1,33 @@
 import { portfolioApp } from "./portfolio.js";
 
+const siteRoot = new URL("../../", import.meta.url);
+const headerPath = new URL("../../components/header.html", import.meta.url);
+const routes = {
+  home: new URL("index.html", siteRoot).href,
+  projects: new URL("pages/projects.html", siteRoot).href,
+  experience: new URL("pages/experience.html", siteRoot).href,
+  skills: new URL("pages/skills.html", siteRoot).href,
+  contact: new URL("pages/contact.html", siteRoot).href,
+};
+
+try {
+  const response = await fetch(headerPath);
+
+  if (!response.ok) {
+    throw new Error(`Header request failed: ${response.status}`);
+  }
+
+  let header = await response.text();
+
+  for (const [route, href] of Object.entries(routes)) {
+    header = header.replaceAll(`{{${route}}}`, href);
+  }
+
+  document.querySelector("#site-header").innerHTML = header;
+} catch (error) {
+  console.error("Could not load shared navigation.", error);
+}
+
 document.addEventListener("alpine:init", () => {
   window.Alpine.data("portfolioApp", portfolioApp);
 });

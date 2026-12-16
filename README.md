@@ -47,7 +47,8 @@ Kemudian buka <http://localhost:8000>.
 - `assets/js/data/` menyimpan data proyek, pengalaman, dan keahlian.
 - `assets/js/features/` menyimpan fitur tema, modal proyek, dan salin teks.
 - `assets/js/portfolio.js` menggabungkan data dan fitur untuk Alpine.
-- `assets/js/bootstrap.js` mendaftarkan komponen Alpine, lalu memuat Alpine.js.
+- `components/header.html` menyimpan header dan navigasi bersama untuk semua halaman.
+- `assets/js/bootstrap.js` memuat header bersama, mendaftarkan komponen Alpine, lalu memuat Alpine.js.
 - `assets/images/` menyimpan pratinjau proyek.
 
 ## Mengubah konten
