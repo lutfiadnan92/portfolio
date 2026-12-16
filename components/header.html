@@ -5,8 +5,7 @@
     <div class="flex items-center justify-between h-16">
       <a
         href="{{home}}"
-        :aria-current="activePage === 'home' ? 'page' : null"
-        :class="activePage === 'home' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
+        data-route="home"
         class="flex items-center gap-2.5 group"
       >
         <div
@@ -30,36 +29,31 @@
       >
         <a
           href="{{home}}"
-          :aria-current="activePage === 'home' ? 'page' : null"
-          :class="activePage === 'home' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
+          data-route="home"
           class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
           >Tentang</a
         >
         <a
           href="{{projects}}"
-          :aria-current="activePage === 'projects' ? 'page' : null"
-          :class="activePage === 'projects' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
+          data-route="projects"
           class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
           >Portofolio</a
         >
         <a
           href="{{experience}}"
-          :aria-current="activePage === 'experience' ? 'page' : null"
-          :class="activePage === 'experience' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
+          data-route="experience"
           class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
           >Pengalaman</a
         >
         <a
           href="{{skills}}"
-          :aria-current="activePage === 'skills' ? 'page' : null"
-          :class="activePage === 'skills' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
+          data-route="skills"
           class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
           >Keahlian</a
         >
         <a
           href="{{contact}}"
-          :aria-current="activePage === 'contact' ? 'page' : null"
-          :class="activePage === 'contact' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
+          data-route="contact"
           class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
           >Kontak</a
         >
@@ -156,40 +150,35 @@
       <a
         @click="mobileMenu = false"
         href="{{home}}"
-        :aria-current="activePage === 'home' ? 'page' : null"
-        :class="activePage === 'home' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
+        data-route="home"
         class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-900 font-medium"
         >Tentang</a
       >
       <a
         @click="mobileMenu = false"
         href="{{projects}}"
-        :aria-current="activePage === 'projects' ? 'page' : null"
-        :class="activePage === 'projects' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
+        data-route="projects"
         class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-900 font-medium"
         >Portofolio</a
       >
       <a
         @click="mobileMenu = false"
         href="{{experience}}"
-        :aria-current="activePage === 'experience' ? 'page' : null"
-        :class="activePage === 'experience' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
+        data-route="experience"
         class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-900 font-medium"
         >Pengalaman</a
       >
       <a
         @click="mobileMenu = false"
         href="{{skills}}"
-        :aria-current="activePage === 'skills' ? 'page' : null"
-        :class="activePage === 'skills' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
+        data-route="skills"
         class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-900 font-medium"
         >Keahlian</a
       >
       <a
         @click="mobileMenu = false"
         href="{{contact}}"
-        :aria-current="activePage === 'contact' ? 'page' : null"
-        :class="activePage === 'contact' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
+        data-route="contact"
         class="block px-3 py-2.5 rounded-xl bg-indigo-600 text-white font-medium text-center"
         >Hubungi Saya</a
       >

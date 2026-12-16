@@ -23,7 +23,28 @@ try {
     header = header.replaceAll(`{{${route}}}`, href);
   }
 
-  document.querySelector("#site-header").innerHTML = header;
+  const mount = document.querySelector("#site-header");
+  mount.innerHTML = header;
+  const activeRoute = location.pathname.endsWith("/projects.html")
+    ? "projects"
+    : location.pathname.endsWith("/experience.html")
+      ? "experience"
+      : location.pathname.endsWith("/skills.html")
+        ? "skills"
+        : location.pathname.endsWith("/contact.html")
+          ? "contact"
+          : "home";
+
+  for (const link of mount.querySelectorAll("a[data-route]")) {
+    if (link.dataset.route === activeRoute) {
+      link.setAttribute("aria-current", "page");
+      link.classList.add(
+        "text-indigo-600",
+        "dark:text-indigo-400",
+        "font-semibold",
+      );
+    }
+  }
 } catch (error) {
   console.error("Could not load shared navigation.", error);
 }
