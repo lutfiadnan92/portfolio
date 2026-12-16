@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="../assets/js/theme-init.js"></script>
     <title>Adnan Lutfi | Software Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -57,7 +58,12 @@
     >
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between h-16">
-          <a href="../index.html" class="flex items-center gap-2.5 group">
+          <a
+            href="../index.html"
+            :aria-current="activePage === 'home' ? 'page' : null"
+            :class="activePage === 'home' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
+            class="flex items-center gap-2.5 group"
+          >
             <div
               class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-cyan-500 flex items-center justify-center text-white font-mono font-bold text-sm shadow-md group-hover:scale-105 transition-transform"
             >
@@ -80,26 +86,36 @@
           >
             <a
               href="../index.html"
+              :aria-current="activePage === 'home' ? 'page' : null"
+              :class="activePage === 'home' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
               class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
               >Tentang</a
             >
             <a
               href="projects.html"
+              :aria-current="activePage === 'projects' ? 'page' : null"
+              :class="activePage === 'projects' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
               class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
               >Portofolio</a
             >
             <a
               href="experience.html"
+              :aria-current="activePage === 'experience' ? 'page' : null"
+              :class="activePage === 'experience' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
               class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
               >Pengalaman</a
             >
             <a
               href="skills.html"
+              :aria-current="activePage === 'skills' ? 'page' : null"
+              :class="activePage === 'skills' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
               class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
               >Keahlian</a
             >
             <a
               href="contact.html"
+              :aria-current="activePage === 'contact' ? 'page' : null"
+              :class="activePage === 'contact' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
               class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
               >Kontak</a
             >
@@ -144,6 +160,8 @@
 
             <a
               href="contact.html"
+              :aria-current="activePage === 'contact' ? 'page' : null"
+              :class="activePage === 'contact' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
               class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium shadow-sm transition-colors"
             >
               Hubungi Saya
@@ -196,30 +214,40 @@
           <a
             @click="mobileMenu = false"
             href="../index.html"
+            :aria-current="activePage === 'home' ? 'page' : null"
+            :class="activePage === 'home' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
             class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-900 font-medium"
             >Tentang</a
           >
           <a
             @click="mobileMenu = false"
             href="projects.html"
+            :aria-current="activePage === 'projects' ? 'page' : null"
+            :class="activePage === 'projects' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
             class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-900 font-medium"
             >Portofolio</a
           >
           <a
             @click="mobileMenu = false"
             href="experience.html"
+            :aria-current="activePage === 'experience' ? 'page' : null"
+            :class="activePage === 'experience' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
             class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-900 font-medium"
             >Pengalaman</a
           >
           <a
             @click="mobileMenu = false"
             href="skills.html"
+            :aria-current="activePage === 'skills' ? 'page' : null"
+            :class="activePage === 'skills' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
             class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-900 font-medium"
             >Keahlian</a
           >
           <a
             @click="mobileMenu = false"
             href="contact.html"
+            :aria-current="activePage === 'contact' ? 'page' : null"
+            :class="activePage === 'contact' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
             class="block px-3 py-2.5 rounded-xl bg-indigo-600 text-white font-medium text-center"
             >Hubungi Saya</a
           >
