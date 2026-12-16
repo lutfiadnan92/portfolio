@@ -1,60 +1,4 @@
-<!doctype html>
-<html lang="id" class="scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script src="../assets/js/theme-init.js"></script>
-    <title>Adnan Lutfi | Software Engineer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="../assets/js/tailwind-config.js"></script>
-    <link rel="stylesheet" href="../assets/css/site.css" />
-
-    <script type="module" src="../assets/js/bootstrap.js"></script>
-  </head>
-  <body
-    x-data="portfolioApp"
-    x-init="init()"
-    :class="darkMode ? 'dark bg-slate-950 text-slate-100' : 'bg-slate-50 text-slate-900'"
-    class="font-sans antialiased transition-colors duration-300 selection:bg-indigo-500 selection:text-white"
-  >
-    <div
-      x-show="toast.show"
-      x-transition:enter="transition ease-out duration-300"
-      x-transition:enter-start="opacity-0 translate-y-4"
-      x-transition:enter-end="opacity-100 translate-y-0"
-      x-transition:leave="transition ease-in duration-200"
-      x-transition:leave-start="opacity-100 translate-y-0"
-      x-transition:leave-end="opacity-0 translate-y-4"
-      x-cloak
-      class="fixed bottom-5 right-5 z-50 flex items-center gap-3 px-4 py-3 rounded-xl shadow-xl border bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-sm font-medium"
-    >
-      <span
-        class="flex h-6 w-6 items-center justify-center rounded-full bg-emerald-500/15 text-emerald-500"
-      >
-        <svg
-          class="w-4 h-4"
-          fill="none"
-          stroke="currentColor"
-          viewBox="0 0 24 24"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="2"
-            d="M5 13l4 4L19 7"
-          ></path>
-        </svg>
-      </span>
-      <span x-text="toast.message"></span>
-    </div>
-    <div id="site-header"></div>
-    <section id="projects" class="py-20">
+export const projectsView = `<section id="projects" class="py-20">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div
           class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12"
@@ -361,6 +305,4 @@
           </div>
         </template>
       </div>
-    </div>
-  </body>
-</html>
+    </div>`;

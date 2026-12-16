@@ -11,7 +11,15 @@ projects[2].screenshot = new URL("absensi.gif", previewBase).href;
 
 export function portfolioApp() {
   return {
-    activePage: location.pathname.endsWith("/projects.html") ? "projects" : location.pathname.endsWith("/experience.html") ? "experience" : location.pathname.endsWith("/skills.html") ? "skills" : location.pathname.endsWith("/contact.html") ? "contact" : "home",
+    activePage: location.pathname.endsWith("/projects.html")
+      ? "projects"
+      : location.pathname.endsWith("/experience.html")
+        ? "experience"
+        : location.pathname.endsWith("/skills.html")
+          ? "skills"
+          : location.pathname.endsWith("/contact.html")
+            ? "contact"
+            : "home",
     darkMode: false,
     mobileMenu: false,
     expFilter: "all",

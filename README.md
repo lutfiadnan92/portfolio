@@ -1,14 +1,16 @@
 # Adnan Lutfi Portfolio
 
-Situs portofolio pribadi Adnan Lutfi, Software Engineer dengan fokus fullstack dan backend. Situs dibangun sebagai halaman HTML statis dengan Tailwind CSS, Alpine.js, dan JavaScript ES module.
+Situs portofolio pribadi Adnan Lutfi, Software Engineer dengan fokus fullstack dan backend. Situs menggunakan satu dokumen HTML dan beberapa view JavaScript ES module. Router History API memperbarui konten tanpa reload penuh.
 
-## Halaman
+## Halaman dan route
 
-- Beranda: `index.html`
-- Portofolio: `pages/projects.html`
-- Pengalaman: `pages/experience.html`
-- Keahlian: `pages/skills.html`
-- Kontak: `pages/contact.html`
+- Beranda: `/`
+- Portofolio: `/#/projects`
+- Pengalaman: `/#/experience`
+- Keahlian: `/#/skills`
+- Kontak: `/#/contact`
+
+Route menggunakan hash, jadi reload selalu meminta `index.html` dan dapat bekerja pada static hosting tanpa aturan rewrite.
 
 ## Menjalankan secara lokal
 
@@ -27,11 +29,6 @@ Kemudian buka <http://localhost:8000>.
 ```text
 .
 ├── index.html
-├── pages/
-│   ├── projects.html
-│   ├── experience.html
-│   ├── skills.html
-│   └── contact.html
 ├── assets/
 │   ├── css/site.css
 │   ├── images/
@@ -39,6 +36,7 @@ Kemudian buka <http://localhost:8000>.
 │       ├── bootstrap.js
 │       ├── portfolio.js
 │       ├── data/
+│       ├── views/
 │       └── features/
 ├── DESIGN.md
 └── README.md
@@ -47,8 +45,8 @@ Kemudian buka <http://localhost:8000>.
 - `assets/js/data/` menyimpan data proyek, pengalaman, dan keahlian.
 - `assets/js/features/` menyimpan fitur tema, modal proyek, dan salin teks.
 - `assets/js/portfolio.js` menggabungkan data dan fitur untuk Alpine.
-- `components/header.html` menyimpan header dan navigasi bersama untuk semua halaman.
-- `assets/js/bootstrap.js` memuat header bersama, mendaftarkan komponen Alpine, lalu memuat Alpine.js.
+- `assets/js/views/` menyimpan view tiap route dan header bersama sebagai template ES module.
+- `assets/js/bootstrap.js` mengatur route SPA, navigasi History API, header, dan pendaftaran Alpine.js.
 - `assets/images/` menyimpan pratinjau proyek.
 
 ## Mengubah konten
