@@ -53,7 +53,7 @@ export const homeView = `<section
 
             <div class="flex flex-wrap items-center gap-3 pt-2">
               <a
-                href="{{projects}}"
+                href="#/projects"
                 :aria-current="activePage === 'projects' ? 'page' : null"
                 :class="activePage === 'projects' ? 'text-indigo-600 dark:text-indigo-400 font-semibold' : ''"
                 class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold shadow-lg shadow-indigo-500/25 transition-all"
@@ -138,7 +138,7 @@ export const homeView = `<section
                 <div
                   class="text-2xl sm:text-3xl font-extrabold text-indigo-600 dark:text-indigo-400"
                 >
-                  8
+                  9
                 </div>
                 <div
                   class="text-xs sm:text-sm text-slate-500 dark:text-slate-400"
